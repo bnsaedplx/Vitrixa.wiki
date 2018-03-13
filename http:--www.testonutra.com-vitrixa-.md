@@ -1,0 +1,3 @@
+A scar happens whilst blood vessels occupy the affected vicinity, which gives the skin the purple appearance. Scars from acne, pox, accidents, or some other sicknesses of <a href="http://www.testonutra.com/vitrixa/">Vitrixa</a> the skin can be dealt with through dermabrasion. Dermabrasion is the gadget of sanding down (planing) the pores and skin with a rotating brush, which stages the scar with the surrounding area. 
+
+[http://www.testonutra.com/vitrixa/](http://www.testonutra.com/vitrixa/)
